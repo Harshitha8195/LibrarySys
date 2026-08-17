@@ -1,0 +1,28 @@
+[
+    {
+        "name": "Harshitha",
+        "borrowed_books": [
+            {
+                "title": "Lion King",
+                "author": "King"
+            },
+            {
+                "title": "King of the jungle ",
+                "author": "King"
+            }
+        ]
+    },
+    {
+        "name": "Harshi",
+        "borrowed_books": [
+            {
+                "title": "King of the jungle ",
+                "author": "King"
+            }
+        ]
+    },
+    {
+        "name": "Harshu",
+        "borrowed_books": []
+    }
+]
